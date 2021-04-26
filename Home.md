@@ -1,0 +1,7 @@
+Welcome to the iHRD-Predict.R wiki!
+
+  INTRODUCTION:iHRD is an R package that determines the tumor label 0 for HR intact phenotype and 1 for homologous recombination deficiency based on Tumor Normal paired NGS (WES) data.
+
+A multi-feature approach of detecting homologous recombination deficiency is an effective approach now. It is becoming more relevant, as we know HR Deficient tumors are particularly more sensitive to certain therapies (PARPi/PLAT). A prior tool HRDdetect adopts a regression model and performs a multiparametric prediction of HRD in tumors. The tool was primarily built for Breast and Ovarian Cancers and its implementation requires WGS data. Since the next-generation whole-exome sequencing is a relatively cost-effective approach and substantially less storage demanding, it has become important to develop algorithms that derive the same type of genomic scar score based multiparametric HRD determination from the exome/clinical exome dataset. In order to perform this analysis, here we introduce the iHRD. It is an R implement classification framework, integrating multiparametric feature scores that are reliably derivable from exomes to perform efficient classification on HRD phenotype. iHRD is a nonlinear SVM-RBF classification framework.
+
+#SVM classification implementation to perform binary HRD prediction from 6 input features.
